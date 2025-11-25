@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35027.167
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WinFormsApp", "WinFormsApp\WinFormsApp.csproj", "{55A379CD-829F-420F-8239-F111BBF87613}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Barcode.Application", "AppLibrary\Barcode.Application.csproj", "{D05C80B2-EB03-4B81-9027-B4D259FAB992}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Barcode.DTO", "Barcode.DTO\Barcode.DTO.csproj", "{297BF2EC-3562-4265-83FD-A4038FDA7FAD}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Barcode.Infraestructure", "Barcode.Infraestructure\Barcode.Infraestructure.csproj", "{DFE6D969-AE99-407F-BA36-A53202B70553}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MainConsole", "MainConsole\MainConsole.csproj", "{CF26ABBE-8A44-4A73-A8BD-89CD17D578C9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Barcode.TestingAlgorithm.Console", "Barcode.TestingAlgorithm.Console\Barcode.TestingAlgorithm.Console.csproj", "{2D5BAF45-22A1-43CB-B984-8C3612C2766D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{55A379CD-829F-420F-8239-F111BBF87613}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{55A379CD-829F-420F-8239-F111BBF87613}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{55A379CD-829F-420F-8239-F111BBF87613}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{55A379CD-829F-420F-8239-F111BBF87613}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D05C80B2-EB03-4B81-9027-B4D259FAB992}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D05C80B2-EB03-4B81-9027-B4D259FAB992}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D05C80B2-EB03-4B81-9027-B4D259FAB992}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D05C80B2-EB03-4B81-9027-B4D259FAB992}.Release|Any CPU.Build.0 = Release|Any CPU
+		{297BF2EC-3562-4265-83FD-A4038FDA7FAD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{297BF2EC-3562-4265-83FD-A4038FDA7FAD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{297BF2EC-3562-4265-83FD-A4038FDA7FAD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{297BF2EC-3562-4265-83FD-A4038FDA7FAD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DFE6D969-AE99-407F-BA36-A53202B70553}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DFE6D969-AE99-407F-BA36-A53202B70553}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DFE6D969-AE99-407F-BA36-A53202B70553}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DFE6D969-AE99-407F-BA36-A53202B70553}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CF26ABBE-8A44-4A73-A8BD-89CD17D578C9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF26ABBE-8A44-4A73-A8BD-89CD17D578C9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF26ABBE-8A44-4A73-A8BD-89CD17D578C9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF26ABBE-8A44-4A73-A8BD-89CD17D578C9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2D5BAF45-22A1-43CB-B984-8C3612C2766D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2D5BAF45-22A1-43CB-B984-8C3612C2766D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2D5BAF45-22A1-43CB-B984-8C3612C2766D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2D5BAF45-22A1-43CB-B984-8C3612C2766D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CDCD5BB6-FDAE-446F-99D8-48E97D82C513}
+	EndGlobalSection
+EndGlobal

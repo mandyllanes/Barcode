@@ -1,0 +1,31 @@
+Data,Name,Price,Weight
+259740712104,Bottom Round Thin,10.34,1.17
+260327021755,SteelHead Trout Fillet,10.56,2.06
+259711342743,Ribeye Steak,19.97,2.14
+260617719881,Chuck Steak Thin Shaved,11.36,1.75
+259711940949, Ribeye Steak,19.97,2.05
+259674120495,T-Bone Steak,12.97,1.58
+259667925168,NY Strip Steak Thin,19.97,1.26
+259667522572,NY Strip Steak Thin,19.97,1.13
+259671325114,Ribeye steak Thin,23.47,1.07
+259758714695,Boneless Brisket Flat,9.86,1.49
+259665927157, NY Strip Steak,16.97,1.60
+261131040840,Ny Strip Steak Family Pack,15.47,2.64
+262355921298,Chuck Tender Roast,8.76,2.43
+262355620764,Chuck Tender Roast,8.76,2.37
+263440916519,Ribeye Steak,14.87,1.11
+261050913898,Sirloin Tender Steak,14.94,0.93
+261050514941,Sirloin Tender Steak,14.94,1.00
+261050914499,Sirloin Tender Steak,14.94,0.97
+259667522572,NY Strip Steak Thin,19.97,1.13
+259667925168,NY Strip Steak Thin,19.97,1.26
+259758128997,Boneless Brisket Flat,9.86,2.94
+259758328793,Boneless Brisket Flat,9.86,2.92
+260394562519,Ribeye Steak Family Pack,19.97,3.13
+261131238988,NY Strip Steak Family Pack,15.47,2.52
+259740512308,Bottom Round Thin,10.34,1.19
+259674120495,T-Bone Steak,12.97,1.58
+259669330502,Ribeye Steak,15.97,1.91
+261131932053,NY Strip Steak Family Pack,12.47,2.57
+259665124457,Ny Strip Steak,13.97,1.75
+
